@@ -1,0 +1,184 @@
+{% load static %} 
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home-About</title>
+
+    <link
+      rel="icon"
+      href="{% static 'main/images/smartphone.png' %}"
+      type="image/png"
+    />
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Abril+Fatface&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="{% static 'main/css/open-iconic-bootstrap.min.css' %}"
+    />
+    <link rel="stylesheet" href="{% static 'main/css/animate.css' %}" />
+
+    <link
+      rel="stylesheet"
+      href="{% static 'main/css/owl.carousel.min.css' %}"
+    />
+    <link
+      rel="stylesheet"
+      href="{% static 'main/css/owl.theme.default.min.css' %}"
+    />
+    <link rel="stylesheet" href="{% static 'main/css/magnific-popup.css' %}" />
+
+    <link rel="stylesheet" href="{% static 'main/css/aos.css' %}" />
+
+    <link rel="stylesheet" href="{% static 'main/css/ionicons.min.css' %}" />
+
+    <link
+      rel="stylesheet"
+      href="{% static 'main/css/bootstrap-datepicker.css' %}"
+    />
+    <link
+      rel="stylesheet"
+      href="{% static 'main/css/jquery.timepicker.css' %}"
+    />
+
+    <link rel="stylesheet" href="{% static 'main/css/flaticon.css' %}" />
+    <link rel="stylesheet" href="{% static 'main/css/icomoon.css' %}" />
+    <link rel="stylesheet" href="{% static 'main/css/style.css' %}" />
+  </head>
+  <body>
+    <div id="colorlib-page">
+      <a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle"><i></i></a>
+      <aside id="colorlib-aside" role="complementary" class="js-fullheight">
+        <nav id="colorlib-main-menu" role="navigation">
+          <ul>
+            <li>
+              <img
+                src="{% static 'main/images/smartphone.png' %}"
+                width="100"
+                class="img-fluid"
+                alt=""
+              />
+            </li>
+            <li><a href="{% url 'home_index' %}">Home</a></li>
+            <li><a href="{% url 'admin_login' %}">Admin</a></li>
+            <li><a href="{% url 'user_login' %}">User</a></li>
+            <li class="colorlib-active"><a href="{% url 'home_about' %}">About</a></li>
+            <li><a href="{% url 'home_contact' %}">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="colorlib-footer">
+          <p class="pfooter">
+            <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+            Copyright &copy;
+            <script>
+              document.write(new Date().getFullYear());
+            </script>
+            All rights reserved <br />
+            Designed and Developed By:
+            <a href="https://www.manacinfotech.in" target="_blank">manacinfotech</a>
+            <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+          </p>
+        </div>
+      </aside>
+      <!-- END COLORLIB-ASIDE -->
+      <div id="colorlib-main">
+        <section
+          class="ftco-about img ftco-section ftco-no-pt ftco-no-pb"
+          id="about-section"
+        >
+          <div class="container-fluid px-0">
+            <div class="row d-flex">
+              <div class="col-md-6 d-flex">
+                <div
+                  class="img d-flex align-self-stretch align-items-center js-fullheight"
+                  style="background-image: url(/static/main/images/aboutus.jpg)"
+                ></div>
+              </div>
+              <div class="col-md-6 d-flex align-items-center">
+                <div
+                  class="text px-4 pt-5 pt-md-0 px-md-4 pr-md-5 ftco-animate"
+                >
+                  <h2 class="mb-4"><span>About Us</span></h2>
+                  <p>
+                    Hateful Meme Dating suggests matches for you based on
+                    your preferences and information from your Dating profile.
+                    Your Dating preferences for potential matches can include
+                    height, age and education. We also use the things you and
+                    others do and provide on Profile Matcher, for example:
+                    Information you added to your Profile Matcher or Dating
+                    profile, like your hometown or the schools you attended.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- END COLORLIB-MAIN -->
+    </div>
+    <!-- END COLORLIB-PAGE -->
+
+    <!-- loader -->
+    <div id="ftco-loader" class="show fullscreen">
+      <svg class="circular" width="48px" height="48px">
+        <circle
+          class="path-bg"
+          cx="24"
+          cy="24"
+          r="22"
+          fill="none"
+          stroke-width="4"
+          stroke="#eeeeee"
+        />
+        <circle
+          class="path"
+          cx="24"
+          cy="24"
+          r="22"
+          fill="none"
+          stroke-width="4"
+          stroke-miterlimit="10"
+          stroke="#F96D00"
+        />
+      </svg>
+    </div>
+
+    <script src="{% static 'main/js/jquery.min.js' %}"></script>
+    <script src="{% static 'main/js/jquery-migrate-3.0.1.min.js' %}"></script>
+    <script src="{% static 'main/js/popper.min.js' %}"></script>
+    <script src="{% static 'main/js/bootstrap.min.js' %}"></script>
+    <script src="{% static 'main/js/jquery.easing.1.3.js' %}"></script>
+
+    <script src="{% static 'main/js/jquery.waypoints.min.js' %}"></script>
+
+    <script src="{% static 'main/js/jquery.stellar.min.js' %}"></script>
+    <script src="{% static 'main/js/owl.carousel.min.js' %}"></script>
+
+    <script src="{% static 'main/js/jquery.magnific-popup.min.js' %}"></script>
+
+    <script src="{% static 'main/js/aos.js' %}"></script>
+    <script src="{% static 'main/js/jquery.animateNumber.min.js' %}"></script>
+
+    <script src="{% static 'main/js/scrollax.min.js' %}"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+    <script src="{% static 'main/js/google-map.js' %}"></script>
+    <script src="{% static 'main/js/main.js' %}"></script>
+  </body>
+</html>
